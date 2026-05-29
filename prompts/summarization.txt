@@ -1,0 +1,47 @@
+# Summarization Prompt Templates
+# Used by: prompt_runner.py
+# Each block is a different prompting strategy
+
+[zero_shot]
+Summarize the following text clearly and concisely:
+{input}
+
+[few_shot]
+Here are two examples of good summaries:
+
+Text: "The sun is a star at the center of our solar system. It provides light and heat to Earth."
+Summary: The sun is a central star providing light and heat to Earth.
+
+Text: "Python is a high-level programming language known for its simplicity and readability."
+Summary: Python is a simple, readable high-level programming language.
+
+Now summarize this:
+Text: "{input}"
+Summary:
+
+[chain_of_thought]
+Let's summarize step by step:
+1. First, identify the main topic
+2. Find the key supporting points
+3. Remove unnecessary details
+4. Combine into one clear sentence
+
+Text: {input}
+
+Step-by-step summary:
+
+[role_prompting]
+You are an expert technical writer who specializes in creating clear, concise summaries for professional audiences.
+
+Your task: Summarize the following in one or two sentences.
+
+Text: {input}
+
+Professional Summary:
+
+[structured_prompting]
+Task: Summarization
+Input: {input}
+Format: One sentence, under 25 words
+Tone: Professional
+Output:

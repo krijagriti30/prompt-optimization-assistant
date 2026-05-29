@@ -1,0 +1,54 @@
+question,expected_answer,category
+What is machine learning?,Machine learning is a subset of AI that enables systems to learn from data,summarization
+Explain neural networks in simple terms,Neural networks are computing systems inspired by biological neural networks in brains,summarization
+What is the difference between AI and ML?,AI is the broader concept while ML is a specific approach to achieve AI,summarization
+Summarize what deep learning is,Deep learning uses multi-layered neural networks to learn representations from data,summarization
+What is natural language processing?,NLP is a branch of AI that helps computers understand and interpret human language,summarization
+What is a large language model?,A large language model is an AI trained on vast text data to understand and generate language,summarization
+What is prompt engineering?,Prompt engineering is the practice of designing inputs to get desired outputs from AI models,summarization
+Explain what GPT stands for,GPT stands for Generative Pre-trained Transformer,summarization
+What is transfer learning?,Transfer learning reuses a pre-trained model on a new but related task,summarization
+What is the transformer architecture?,Transformer is a neural network architecture using self-attention mechanisms for sequence tasks,summarization
+Write a Python function to reverse a string,def reverse_string(s): return s[::-1],coding
+Write a function to check if a number is prime,"def is_prime(n): return n > 1 and all(n % i != 0 for i in range(2, int(n**0.5)+1))",coding
+Write a Python function to find the factorial of a number,"def factorial(n): return 1 if n == 0 else n * factorial(n-1)",coding
+How do you read a CSV file in Python?,Use pandas: df = pd.read_csv('file.csv'),coding
+Write a function to count words in a string,def count_words(s): return len(s.split()),coding
+Write a list comprehension to get even numbers from 1 to 20,"[x for x in range(1, 21) if x % 2 == 0]",coding
+How do you handle exceptions in Python?,Use try-except blocks to catch and handle exceptions,coding
+Write a function to flatten a nested list,"def flatten(lst): return [x for sublist in lst for x in sublist]",coding
+How do you sort a dictionary by value in Python?,"sorted(d.items(), key=lambda x: x[1])",coding
+Write a Python function to check if a string is a palindrome,def is_palindrome(s): return s == s[::-1],coding
+If all cats are animals and some animals are pets then are some cats pets?,Not necessarily — some cats may be pets but it cannot be concluded from the premises alone,reasoning
+A bat and ball cost $1.10 total. The bat costs $1 more than the ball. How much is the ball?,The ball costs $0.05,reasoning
+What comes next in the sequence: 2 4 8 16?,32 — each number doubles,reasoning
+If it takes 5 machines 5 minutes to make 5 widgets how long for 100 machines to make 100 widgets?,5 minutes,reasoning
+Sally has 3 brothers and each brother has 2 sisters. How many sisters does Sally have?,2 sisters,reasoning
+A farmer has 17 sheep and all but 9 run away. How many are left?,9 sheep,reasoning
+What is heavier: a pound of feathers or a pound of gold?,They weigh the same — both are one pound,reasoning
+If you have a 3-gallon and 5-gallon jug how do you measure exactly 4 gallons?,Fill 5-gallon; pour into 3-gallon; empty 3-gallon; pour remaining 2 gallons in; fill 5-gallon again; top up 3-gallon,reasoning
+Two trains 100 miles apart travel toward each other at 50mph each. When do they meet?,After 1 hour,reasoning
+A snail climbs 3 feet up a 10-foot wall each day but slides back 2 feet at night. How many days to reach the top?,8 days,reasoning
+What is the capital of France?,Paris,qa
+Who invented the telephone?,Alexander Graham Bell,qa
+What is the speed of light?,Approximately 299792458 meters per second,qa
+Who wrote Romeo and Juliet?,William Shakespeare,qa
+What is the largest planet in our solar system?,Jupiter,qa
+When was the World Wide Web invented?,1989 by Tim Berners-Lee,qa
+What does CPU stand for?,Central Processing Unit,qa
+What is the boiling point of water in Celsius?,100 degrees Celsius,qa
+Who painted the Mona Lisa?,Leonardo da Vinci,qa
+What is the chemical symbol for gold?,Au,qa
+Extract the email from: Contact us at support@company.com for help,support@company.com,extraction
+Extract the date from: The meeting is on 25th December 2024,25th December 2024,extraction
+Extract the price from: The product costs $49.99 per month,$49.99,extraction
+Extract the phone number from: Call us at 555-123-4567,555-123-4567,extraction
+Extract all nouns from: The quick brown fox jumps over the lazy dog,"fox, dog",extraction
+Extract the company name from: I work at Google as a software engineer,Google,extraction
+Extract the city from: She lives in New York and loves the city,New York,extraction
+Extract the percentage from: Sales increased by 23% this quarter,23%,extraction
+Extract the name from: Dear John please find attached the report,John,extraction
+Extract programming languages from: I know Python Java and JavaScript,"Python, Java, JavaScript",extraction
+What year was Python created?,1991,qa
+What does API stand for?,Application Programming Interface,qa
+Name the founder of Microsoft.,Bill Gates and Paul Allen,qa

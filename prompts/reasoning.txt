@@ -1,0 +1,42 @@
+# Reasoning Prompt Templates
+
+[zero_shot]
+Answer this reasoning question:
+{input}
+
+[few_shot]
+Example reasoning:
+
+Q: If all dogs are animals and Buddy is a dog, is Buddy an animal?
+A: Yes, Buddy is an animal because all dogs are animals and Buddy is a dog.
+
+Q: A store sells apples for $2 each. How much for 5 apples?
+A: $10, because 5 × $2 = $10.
+
+Now answer:
+Q: {input}
+A:
+
+[chain_of_thought]
+Think through this carefully, step by step:
+
+Question: {input}
+
+Step 1 - Understand the problem:
+Step 2 - Identify key information:
+Step 3 - Apply logic:
+Step 4 - Final answer:
+
+[role_prompting]
+You are a logical reasoning expert and puzzle solver. You always break down problems methodically and explain your reasoning clearly.
+
+Question: {input}
+
+Logical Answer:
+
+[structured_prompting]
+Task: Logical Reasoning
+Question: {input}
+Approach: Analytical
+Show working: Yes
+Final Answer:

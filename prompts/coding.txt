@@ -1,0 +1,40 @@
+# Coding Prompt Templates
+
+[zero_shot]
+Write a Python solution for:
+{input}
+
+[few_shot]
+Here are coding examples:
+
+Task: Reverse a string
+Solution: def reverse_string(s): return s[::-1]
+
+Task: Check if number is even
+Solution: def is_even(n): return n % 2 == 0
+
+Now solve this:
+Task: {input}
+Solution:
+
+[chain_of_thought]
+Solve this coding task step by step:
+1. Understand what is being asked
+2. Plan the logic
+3. Write the code
+4. Add a brief explanation
+
+Task: {input}
+
+[role_prompting]
+You are a senior Python developer with 10 years of experience writing clean, efficient code.
+
+Write a well-commented Python function for:
+{input}
+
+[structured_prompting]
+Task: Write Python code
+Problem: {input}
+Requirements: Clean, commented, efficient
+Language: Python 3
+Output format: Function with docstring
